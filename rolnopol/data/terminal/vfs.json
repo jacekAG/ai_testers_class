@@ -1,0 +1,402 @@
+{
+  "name": "/",
+  "children": {
+    "configs": {
+      "children": {
+        "terminal.json": {
+          "title": "Terminal Config",
+          "type": "json",
+          "content": {
+            "prompt": "guest@archive:~$",
+            "theme": "green",
+            "effects": true,
+            "autoScroll": true
+          }
+        },
+        "themes": {
+          "children": {
+            "green.json": {
+              "title": "Green Theme",
+              "type": "json",
+              "content": {
+                "name": "green",
+                "foreground": "#66ff99",
+                "background": "#04110a"
+              }
+            },
+            "amber.json": {
+              "title": "Amber Theme",
+              "type": "json",
+              "content": {
+                "name": "amber",
+                "foreground": "#ffcc66",
+                "background": "#120d04"
+              }
+            }
+          }
+        }
+      }
+    },
+    "docs": {
+      "children": {
+        "readme.md": {
+          "title": "Terminal README",
+          "type": "text",
+          "content": "This is a sample virtual filesystem used by the terminal API. Edit JSON files under data/terminal to modify content."
+        },
+        "guide": {
+          "children": {
+            "filesystem.md": {
+              "title": "Filesystem Guide",
+              "type": "text",
+              "content": "Use ls to inspect directories, cd to move, pwd to show the current path, and tree to print nested folders."
+            },
+            "commands.md": {
+              "title": "Command Guide",
+              "type": "text",
+              "content": "Terminal commands are served by the backend and can be synced from disk with /terminal/sync."
+            },
+            "restricted.md": {
+              "title": "Restricted Guide",
+              "type": "text",
+              "access": "password",
+              "password": "amber",
+              "passwordHint": "Look for the warmer archive light.",
+              "content": "This guide is protected and can only be opened with the correct password."
+            },
+            "release-notes.md": {
+              "title": "Release Notes",
+              "type": "text",
+              "content": "- Added disk-backed scripts\n- Added nested VFS samples\n- Added sync endpoint"
+            },
+            "secret-index.md": {
+              "title": "Secret Index",
+              "type": "text",
+              "secret": true,
+              "content": "This hidden index maps the quiet corners of the archive and only appears in verbose all-files listings."
+            }
+          }
+        }
+      }
+    },
+    "logs": {
+      "children": {
+        "system.log": {
+          "title": "System Log",
+          "type": "text",
+          "content": "[00:00] boot sequence initiated\n[00:01] registry synced\n[00:02] terminal ready\n"
+        },
+        "boot.log": {
+          "title": "Boot Log",
+          "type": "text",
+          "content": "[00:00] init\n[00:00] load scripts\n[00:01] mount vfs\n[00:02] shell online\n"
+        },
+        "api": {
+          "children": {
+            "requests.log": {
+              "title": "API Requests",
+              "type": "text",
+              "content": "GET /api/v1/terminal/commands 200\nPOST /api/v1/terminal/execute 200\nPOST /api/v1/terminal/sync 200\n"
+            }
+          }
+        }
+      }
+    },
+    "vault": {
+      "access": "password",
+      "password": "ember",
+      "passwordHint": "The archive remembers the color of fire.",
+      "children": {
+        "manifest.txt": {
+          "title": "Vault Manifest",
+          "type": "text",
+          "content": "Entry 01: sealed records\nEntry 02: restricted references\nEntry 03: archival keys"
+        },
+        "sealed-notes.txt": {
+          "title": "Sealed Notes",
+          "type": "text",
+          "content": "These notes are only readable after the vault has been unlocked."
+        }
+      }
+    },
+    ".control-room": {
+      "title": "Control Room",
+      "hidden": true,
+      "children": {
+        "ops-log.txt": {
+          "title": "Operations Log",
+          "type": "text",
+          "content": "Fallback relays calibrated.\nClock drift corrected.\nArchive control loop stable."
+        },
+        "switchboard.json": {
+          "title": "Switchboard",
+          "type": "json",
+          "content": {
+            "channels": [
+              {
+                "id": "north-grid",
+                "status": "stable",
+                "latencyMs": 14
+              },
+              {
+                "id": "deep-vault",
+                "status": "standby",
+                "latencyMs": 27
+              }
+            ],
+            "maintenanceWindow": {
+              "day": "Thursday",
+              "start": "22:00",
+              "durationMinutes": 45
+            }
+          }
+        }
+      }
+    },
+    "media": {
+      "children": {
+        "banners": {
+          "children": {
+            "welcome.svg": {
+              "title": "Welcome Banner",
+              "type": "image",
+              "contentType": "image/svg+xml",
+              "src": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" fill=\"#07110f\"/><text x=\"24\" y=\"74\" fill=\"#7dffb2\" font-family=\"monospace\" font-size=\"28\">WELCOME TO THE ARCHIVE</text></svg>"
+            },
+            "hello.txt": {
+              "title": "Hello Banner",
+              "type": "text",
+              "content": "This is a text-based banner that can be displayed in the terminal."
+            },
+            "banner.png": {
+              "title": "PNG Banner",
+              "type": "image",
+              "contentType": "image/png",
+              "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAAgCAYAAADQYy8VAAAACXBIWXMAAAsTAAALEwEAmpwYAAABGklEQVR4nO3bMQEAAAgDoJvc/9K3hHFQhBqQmZJ"
+            },
+            "animated.gif": {
+              "title": "Animated Banner",
+              "type": "image",
+              "contentType": "image/gif",
+              "src": "data:image/gif;base64,R0lGODlhEAAQAPIAAP///wAAAMLCwkJCQv///wAAAAAAAAAAACH5BAEAAAIALAAAAAAQABAAAAM6CLrc/jDKSau9OOvNu/9gKI5kaZ5oqq5sAQA7"
+            }
+          }
+        },
+        "icons": {
+          "children": {
+            "terminal.svg": {
+              "title": "Terminal Icon",
+              "type": "image",
+              "contentType": "image/svg+xml",
+              "src": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"8\" fill=\"#0b120f\"/><path d=\"M14 20h36v24H14z\" fill=\"none\" stroke=\"#66ff99\" stroke-width=\"3\"/><path d=\"M20 28l8 4-8 4\" fill=\"none\" stroke=\"#66ff99\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32 36h12\" stroke=\"#66ff99\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+            }
+          }
+        }
+      }
+    },
+    "structures": {
+      "children": {
+        "stack.json": {
+          "title": "Stack Structure",
+          "type": "json",
+          "content": {
+            "type": "stack",
+            "top": "delta",
+            "items": ["alpha", "beta", "gamma", "delta"]
+          }
+        },
+        "queue.json": {
+          "title": "Queue Structure",
+          "type": "json",
+          "content": {
+            "type": "queue",
+            "front": "task-01",
+            "rear": "task-04",
+            "items": ["task-01", "task-02", "task-03", "task-04"]
+          }
+        },
+        "graph.json": {
+          "title": "Graph Structure",
+          "type": "json",
+          "content": {
+            "type": "graph",
+            "nodes": ["archive", "vault", "signal", "lab"],
+            "edges": [
+              ["archive", "vault"],
+              ["archive", "signal"],
+              ["signal", "lab"]
+            ]
+          }
+        },
+        "tree.json": {
+          "title": "Tree Structure",
+          "type": "json",
+          "content": {
+            "type": "tree",
+            "value": "root",
+            "children": [
+              {
+                "value": "branch-a",
+                "children": [{ "value": "leaf-a1" }, { "value": "leaf-a2" }]
+              },
+              {
+                "value": "branch-b",
+                "children": [{ "value": "leaf-b1" }]
+              }
+            ]
+          }
+        },
+        "linked-list.json": {
+          "title": "Linked List",
+          "type": "json",
+          "content": {
+            "type": "linked-list",
+            "head": {
+              "value": "node-1",
+              "next": {
+                "value": "node-2",
+                "next": {
+                  "value": "node-3",
+                  "next": null
+                }
+              }
+            }
+          }
+        },
+        "matrix.json": {
+          "title": "Adjacency Matrix",
+          "type": "json",
+          "content": {
+            "type": "matrix",
+            "rows": [
+              [0, 1, 1],
+              [1, 0, 0],
+              [1, 0, 0]
+            ]
+          }
+        }
+      }
+    },
+    "projects": {
+      "children": {
+        "rolnopol-jt": {
+          "children": {
+            "notes.md": {
+              "title": "Project Notes",
+              "type": "text",
+              "content": "Terminal scripts are loaded from the backend and can be refreshed with sync."
+            },
+            "demo.txt": {
+              "title": "Demo File",
+              "type": "text",
+              "content": "Sample content for ls/cat demos."
+            },
+            "scripts": {
+              "children": {
+                "runbook.md": {
+                  "title": "Runbook",
+                  "type": "text",
+                  "content": "1. list scripts\n2. sync terminal data\n3. cd docs\n4. tree --depth 2"
+                }
+              }
+            }
+          }
+        },
+        "sandbox": {
+          "children": {
+            "notes.txt": {
+              "title": "Sandbox Notes",
+              "type": "text",
+              "content": "This folder is safe to experiment in."
+            }
+          }
+        }
+      }
+    },
+    "tmp": {
+      "children": {
+        "cache": {
+          "children": {}
+        },
+        "glitch-lab": {
+          "title": "Glitch Lab",
+          "effect": {
+            "kind": "glitch",
+            "durationMs": 3600,
+            "label": "glitch"
+          },
+          "children": {
+            "static.txt": {
+              "title": "Static Burst",
+              "type": "text",
+              "effect": {
+                "kind": "glitch",
+                "durationMs": 2400,
+                "label": "glitch"
+              },
+              "content": "████ ░░▒▒▒▒▒▒ ░░░░████"
+            },
+            "echoes.md": {
+              "title": "Echoes",
+              "type": "text",
+              "effect": "glitch",
+              "content": "The archive flickers."
+            }
+          }
+        },
+        "reboot-core": {
+          "title": "Reboot Core",
+          "effect": {
+            "kind": "reboot",
+            "durationMs": 5400,
+            "glitchDurationMs": 1600,
+            "rebootDurationMs": 3800,
+            "label": "reboot"
+          },
+          "children": {
+            "handoff.txt": {
+              "title": "Handoff Sequence",
+              "type": "text",
+              "effect": {
+                "kind": "reboot",
+                "durationMs": 4400,
+                "glitchDurationMs": 1300,
+                "rebootDurationMs": 3100,
+                "label": "reboot"
+              },
+              "content": ">>> INIT REBOOT CORE\n>>> STABILIZING SIGNAL LATTICE\n>>> RESTORING THE SHELL FROM ORBITAL MEMORY"
+            },
+            "status.md": {
+              "title": "Reboot Status",
+              "type": "text",
+              "content": "This node glows, glitches, and then returns as if it was freshly booted from the future."
+            }
+          }
+        },
+        "uploads": {
+          "children": {
+            "sample.txt": {
+              "title": "Uploaded Sample",
+              "type": "text",
+              "content": "Temporary upload placeholder."
+            }
+          }
+        }
+      }
+    },
+    "assets": {
+      "children": {
+        "signal-image": {
+          "title": "Signal Frame",
+          "type": "image",
+          "src": "data:image/svg+xml;charset=UTF-8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\"><rect width=\"480\" height=\"240\" fill=\"#0b120f\"/><circle cx=\"240\" cy=\"120\" r=\"64\" fill=\"none\" stroke=\"#66ff99\" stroke-width=\"8\"/><path d=\"M40 120h110M330 120h110\" stroke=\"#66ff99\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M240 56v128M208 88l64 64M304 88l-64 64\" stroke=\"#66ff99\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+        },
+        "archive-banner": {
+          "title": "Archive Banner",
+          "type": "text",
+          "content": "ARCHIVE NODE ONLINE"
+        }
+      }
+    }
+  }
+}
